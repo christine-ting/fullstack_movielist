@@ -5,8 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon ./server/index.js",
-    "build": "webpack -d -w"
+    "start": "node init && nodemon ./server/index.js",
+    "seed": "node ./database/seed.js",
+    "build": "node init && webpack -d -w"
   },
   "repository": {
     "type": "git",
