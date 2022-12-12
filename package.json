@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon ./server/index.js",
+    "start": "node init && nodemon ./server/index.js",
     "seed": "node ./database/seed.js",
-    "build": "webpack -d -w"
+    "build": "node init && webpack -d -w"
   },
   "repository": {
     "type": "git",
@@ -23,7 +23,7 @@
     "axios": "^0.19.2",
     "body-parser": "^1.19.0",
     "cors": "^2.8.5",
-    "express": "^4.17.1",
+    "express": "^4.17.3",
     "morgan": "^1.10.0",
     "mysql": "^2.18.1",
     "nodemon": "^2.0.3",
